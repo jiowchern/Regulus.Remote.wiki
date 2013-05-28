@@ -1,3 +1,4 @@
 Welcome to the Regulus wiki!
 
-[Regulus]
+[前言](Regulus)
+[展示程式](Demo)
