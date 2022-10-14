@@ -1,1 +1,1 @@
-[Troubleshoot](Troubleshoot.md)
+[Troubleshoot](Troubleshoot)
